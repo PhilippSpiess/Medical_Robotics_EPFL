@@ -1,21 +1,27 @@
-# Medical robotics
+# Medical Robotics
 
-Medical robotic projects I have been working on during my Master at EPFL.
+Medical robotics projects from my Master's at EPFL.
 
-## Brain-computer Interaction
-In a team of four, we recorded our own electroencephalogram (EEG) data and designed a classifier to detect specific brain signals (error-related potentials). For example, ErrPs can be used as negative rewards in a reinforcement learning planning algorithm for the shared control of the wheelchairs for paraplegic people.
+## Brain-Computer Interaction
 
-The data engineering pipeline (in Matlab) involved a spectral filter, a spatial filter, a canonical component analysis, a principal component analysis, and a sliding window so that the system can decode in real-time. We achieved a MCC classification score of 0.89.
+In a team of four, we recorded our own electroencephalogram (EEG) data and built a classifier that detects error-related potentials (ErrPs), brain signals produced when a person notices a mistake.
+ErrPs can serve as negative rewards in a reinforcement learning planner, for example in the shared control of wheelchairs for paraplegic people.
+
+The real-time decoding pipeline (MATLAB) combined spectral and spatial filtering, canonical correlation analysis, principal component analysis and a sliding window. The classifier reached a Matthews
+correlation coefficient (MCC) of 0.89.
 
 ## Flexible Bioelectronics
-In a group of four, we designed a "Silent Speech Interface" which could potentially help people who lost the ability to talk because of laryngectomy to express themselves using the detection of their cheek muscles with a soft, transparent and confortable device. The scope of this project was purely theoretical and involved literature understanding and a discussion around the manufacturing, the electronics, the materials, the biocompatibility, the flexibility and the functionality of the designed device.
+
+In a team of four, we designed a silent speech interface: a soft, transparent and comfortable device that detects cheek-muscle activity, to help people who lost their voice after a laryngectomy
+communicate. The project was conceptual, covering the literature, manufacturing, electronics, materials, biocompatibility, flexibility and function of the device.
 
 ## Fundamentals of Neuroengineering
 
-- Arm motion prediction using Multiunit recordings
-- Modelling Electrical Stimulation of the Nervous System
-- Electroneurographic (ENG) afferents signals signal processing
+- Arm motion prediction from multi-unit neural recordings
+- Modelling electrical stimulation of the nervous system
+- Signal processing of afferent electroneurographic (ENG) signals
 
-## Sensorymotor Neuroprosthetics
+## Sensorimotor Neuroprosthetics
 
-In this work, we present a novel device that aims at reducing nicotine addiction through neuromodulation. The proposed device presented forth uses a combination of activation of the PFC and suppression of the insular cortex, using Low- Intensity Focused Ultrasound (LIFU) integrated in a minimaly-invasive device.
+We designed a minimally invasive neuromodulation device to reduce nicotine addiction. It uses low-intensity focused ultrasound (LIFU) to activate the prefrontal cortex (PFC) and suppress the insular
+cortex.
